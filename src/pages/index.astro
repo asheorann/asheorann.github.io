@@ -23,6 +23,7 @@ const recentThoughts = thoughtsWithReadingTime
 const allProjects = await getCollection('projects');
 const featuredProjects = allProjects
   .filter(p => p.data.featured)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 4);
 
 // Top of mind nodes - data-driven for easy editing
@@ -66,17 +67,6 @@ const topOfMindNodes = [
     <div class="float-circle float-4"></div>
   </div>
 
-  <!-- Under Construction Banner -->
-  <div class="construction-banner">
-    <span class="mono-lower">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; vertical-align: middle; margin-right: 0.5rem;">
-        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-        <path d="M2 17l10 5 10-5"></path>
-        <path d="M2 12l10 5 10-5"></path>
-      </svg>
-      under construction
-    </span>
-  </div>
 
   <div class="page-wrapper">
     <!-- Hero Landing Section -->
@@ -559,7 +549,7 @@ const topOfMindNodes = [
     position: relative;
   }
 
-  /* Gradient Mesh Background - Warm sand tones with subtle hints */
+  /* Gradient Mesh Background - Subtle professional */
   .gradient-mesh {
     position: fixed;
     top: 0;
@@ -567,24 +557,24 @@ const topOfMindNodes = [
     width: 100%;
     height: 100%;
     z-index: -1;
-    opacity: 0.4;
+    opacity: 0.3;
     background:
-      radial-gradient(at 20% 30%, rgba(196, 181, 165, 0.12) 0px, rgba(196, 181, 165, 0.06) 30%, transparent 60%),
-      radial-gradient(at 80% 20%, rgba(201, 212, 216, 0.1) 0px, rgba(201, 212, 216, 0.05) 30%, transparent 60%),
-      radial-gradient(at 40% 80%, rgba(184, 169, 154, 0.1) 0px, rgba(184, 169, 154, 0.05) 30%, transparent 60%),
-      radial-gradient(at 90% 70%, rgba(212, 197, 181, 0.08) 0px, rgba(212, 197, 181, 0.04) 30%, transparent 60%);
-    animation: meshShift 20s ease-in-out infinite;
+      radial-gradient(at 20% 30%, rgba(139, 115, 85, 0.06) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, rgba(100, 100, 100, 0.04) 0px, transparent 50%),
+      radial-gradient(at 40% 80%, rgba(139, 115, 85, 0.05) 0px, transparent 50%),
+      radial-gradient(at 90% 70%, rgba(100, 100, 100, 0.03) 0px, transparent 50%);
+    animation: meshShift 25s ease-in-out infinite;
     transition: opacity 400ms ease;
     filter: blur(2px);
   }
 
   [data-theme="dark"] .gradient-mesh {
-    opacity: 0.15;
+    opacity: 0.12;
     background:
-      radial-gradient(at 20% 30%, rgba(196, 181, 165, 0.08) 0px, transparent 50%),
-      radial-gradient(at 80% 20%, rgba(143, 163, 170, 0.06) 0px, transparent 50%),
-      radial-gradient(at 40% 80%, rgba(184, 169, 154, 0.05) 0px, transparent 50%),
-      radial-gradient(at 90% 70%, rgba(196, 181, 165, 0.05) 0px, transparent 50%);
+      radial-gradient(at 20% 30%, rgba(196, 168, 130, 0.06) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, rgba(150, 150, 150, 0.04) 0px, transparent 50%),
+      radial-gradient(at 40% 80%, rgba(196, 168, 130, 0.04) 0px, transparent 50%),
+      radial-gradient(at 90% 70%, rgba(150, 150, 150, 0.03) 0px, transparent 50%);
   }
 
   @keyframes meshShift {
@@ -619,39 +609,39 @@ const topOfMindNodes = [
   }
 
   .float-1 {
-    width: 350px;
-    height: 350px;
-    background: radial-gradient(circle, rgba(196, 181, 165, 0.25) 0%, rgba(196, 181, 165, 0.12) 50%, transparent 100%);
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(139, 115, 85, 0.08) 0%, rgba(139, 115, 85, 0.03) 50%, transparent 100%);
     top: 10%;
     right: 15%;
-    animation: float1 25s ease-in-out infinite;
+    animation: float1 30s ease-in-out infinite;
   }
 
   .float-2 {
-    width: 250px;
-    height: 250px;
-    background: radial-gradient(circle, rgba(201, 212, 216, 0.22) 0%, rgba(201, 212, 216, 0.1) 50%, transparent 100%);
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(100, 100, 100, 0.06) 0%, rgba(100, 100, 100, 0.02) 50%, transparent 100%);
     bottom: 15%;
     left: 10%;
-    animation: float2 30s ease-in-out infinite;
+    animation: float2 35s ease-in-out infinite;
   }
 
   .float-3 {
-    width: 300px;
-    height: 300px;
-    background: radial-gradient(circle, rgba(212, 197, 181, 0.2) 0%, rgba(212, 197, 181, 0.08) 50%, transparent 100%);
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(139, 115, 85, 0.06) 0%, rgba(139, 115, 85, 0.02) 50%, transparent 100%);
     top: 50%;
     left: 5%;
-    animation: float3 35s ease-in-out infinite;
+    animation: float3 40s ease-in-out infinite;
   }
 
   .float-4 {
-    width: 220px;
-    height: 220px;
-    background: radial-gradient(circle, rgba(184, 169, 154, 0.26) 0%, rgba(184, 169, 154, 0.12) 50%, transparent 100%);
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(100, 100, 100, 0.07) 0%, rgba(100, 100, 100, 0.02) 50%, transparent 100%);
     bottom: 25%;
     right: 20%;
-    animation: float4 28s ease-in-out infinite;
+    animation: float4 32s ease-in-out infinite;
   }
 
   @keyframes float1 {
@@ -700,28 +690,28 @@ const topOfMindNodes = [
   }
 
   [data-theme="dark"] .float-circle {
-    opacity: 0.18;
+    opacity: 0.12;
   }
 
   /* Cursor Light */
   .cursor-light {
     position: fixed;
-    width: 700px;
-    height: 700px;
-    background: radial-gradient(circle, rgba(184, 169, 154, 0.1) 0%, rgba(196, 181, 165, 0.06) 35%, rgba(184, 169, 154, 0.03) 60%, transparent 80%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(139, 115, 85, 0.06) 0%, rgba(100, 100, 100, 0.03) 40%, transparent 70%);
     pointer-events: none;
     z-index: 1;
     transform: translate(-50%, -50%);
     transition: opacity 300ms ease, background 300ms ease, filter 300ms ease;
     opacity: 0;
     mix-blend-mode: darken;
-    filter: blur(25px);
+    filter: blur(30px);
   }
 
   [data-theme="dark"] .cursor-light {
-    background: radial-gradient(circle, rgba(196, 181, 165, 0.18) 0%, rgba(184, 169, 154, 0.12) 30%, rgba(196, 181, 165, 0.08) 50%, transparent 75%);
+    background: radial-gradient(circle, rgba(196, 168, 130, 0.1) 0%, rgba(150, 150, 150, 0.06) 40%, transparent 70%);
     mix-blend-mode: lighten;
-    filter: blur(30px);
+    filter: blur(35px);
   }
 
   @media (hover: hover) {
@@ -730,34 +720,6 @@ const topOfMindNodes = [
     }
   }
 
-  /* Construction Banner */
-  .construction-banner {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    background: rgba(184, 169, 154, 0.15);
-    border-bottom: 1px solid rgba(184, 169, 154, 0.3);
-    backdrop-filter: blur(10px);
-    padding: 0.5rem;
-    text-align: center;
-    z-index: 1001;
-    animation: fadeInDown 600ms ease forwards;
-  }
-
-  .construction-banner span {
-    color: #8a7f74;
-    font-size: 0.8125rem;
-  }
-
-  [data-theme="dark"] .construction-banner {
-    background: rgba(196, 181, 165, 0.1);
-    border-bottom: 1px solid rgba(196, 181, 165, 0.2);
-  }
-
-  [data-theme="dark"] .construction-banner span {
-    color: #c4b5a5;
-  }
 
   /* Scroll Progress Indicator */
   .scroll-progress {
@@ -1133,20 +1095,11 @@ const topOfMindNodes = [
     line-height: 1.1;
     margin-bottom: 1.5rem;
     letter-spacing: -0.02em;
-    background: linear-gradient(135deg, #3d342c 0%, #5a4f44 25%, #7a6d60 50%, var(--accent) 75%, var(--accent-secondary) 100%);
-    background-size: 200% 200%;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: gradientShift 8s ease infinite;
+    color: var(--text);
   }
 
   [data-theme="dark"] .hero-name-large {
-    background: linear-gradient(135deg, #c4b8aa 0%, var(--accent) 40%, var(--accent-secondary) 100%);
-    background-size: 200% 200%;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--text);
   }
 
   @keyframes gradientShift {
@@ -1193,10 +1146,10 @@ const topOfMindNodes = [
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    padding: 2rem 4rem 1.5rem;
+    padding: 1.5rem 4rem;
     border-bottom: 1px solid var(--border);
     position: sticky;
-    top: 2.5rem;
+    top: 0;
     background: var(--bg);
     backdrop-filter: blur(10px);
     z-index: 100;
@@ -1214,14 +1167,14 @@ const topOfMindNodes = [
 
   .top-nav.pinned {
     position: fixed;
-    top: 2.5rem !important;
+    top: 0 !important;
     left: 0;
     right: 0;
     opacity: 1;
     transform: translateY(0);
     pointer-events: all;
     z-index: 1000;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
   }
 
   .nav-left {
@@ -1255,9 +1208,13 @@ const topOfMindNodes = [
   }
 
   .pin-toggle.active {
-    color: var(--accent);
-    border-color: var(--accent);
-    background: rgba(184, 169, 154, 0.12);
+    color: var(--text);
+    border-color: var(--text);
+    background: rgba(0, 0, 0, 0.04);
+  }
+
+  [data-theme="dark"] .pin-toggle.active {
+    background: rgba(255, 255, 255, 0.08);
   }
 
   .pin-toggle.active svg {
@@ -1523,10 +1480,9 @@ const topOfMindNodes = [
     max-width: 280px;
     margin-left: 1.5rem;
     margin-bottom: 1rem;
-    transform: rotate(-2deg);
-    background: #fdfaf6;
+    background: var(--surface);
     padding: 8px 8px 24px 8px;
-    box-shadow: 0 2px 12px rgba(60, 50, 40, 0.08);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     border: 1px solid var(--border);
   }
 
