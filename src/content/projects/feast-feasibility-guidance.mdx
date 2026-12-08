@@ -1,0 +1,14 @@
+---
+title: "FEAST: FEAsibility-gated STeering for Continuous Generative Models"
+date: 2026-04-20
+summary: "A feasibility-aware guidance mechanism that adaptively scales per-element guidance using local feasibility signals, improving the conditioning-quality trade-off for 3D molecular generation and protein generation in latent space."
+tags: ["research", "generative-models", "molecules"]
+featured: true
+hasFullPage: false
+links:
+  - { label: "paper", url: "/papers/Feasibility_Guidance.pdf" }
+---
+
+Co-authored with Yan Pan, Yijia Jiang, and Neha Peddinti for CIS 6270 at Penn.
+
+We study continuous generative models across two modalities: 3D molecular generation on QM9 and protein generation in ESM-2 latent space. Standard classifier-free guidance improves property control but reduces validity, motivating FEAST (FEAsibility-gated STeering), which adaptively scales per-element guidance using local feasibility signals. For molecules, FEAST raises validity and improves atom stability. For proteins, FEAST preserves 100% family accuracy while recovering sequence diversity lost under standard guidance.

@@ -3,15 +3,17 @@
 
 /* Design tokens */
 :root {
-  /* Colors - Light mode */
-  --bg: #f9f9f7;
-  --text: #1a1a1a;
-  --muted: #888;
-  --border: #e5e3dd;
-  --accent: #A8B5D9;
-  --accent-secondary: #B8A8C9;
-  --surface: #ffffff;
-  --card-bg: #f5f6fa;
+  /* Colors - Light mode: Warm sand/papery palette with subtle pastel hints */
+  --bg: #f7f3ed;
+  --text: #2c2520;
+  --muted: #8a7f74;
+  --border: #e0d6c8;
+  --accent: #b8a99a;
+  --accent-secondary: #c4b5a8;
+  --accent-pastel: #d4c5b5;
+  --accent-hint: #c9d4d8;
+  --surface: #fdfaf6;
+  --card-bg: #f2ede6;
 
   /* Typography */
   --font-serif: 'Source Serif 4', serif;
@@ -41,16 +43,18 @@
   --header-height: 3.75rem; /* 60px */
 }
 
-/* Dark mode */
+/* Dark mode: Warm dark palette */
 [data-theme="dark"] {
-  --bg: #1a1714;
-  --text: #f0ede8;
-  --muted: #999;
-  --border: #3a3630;
-  --accent: #A8B5D9;
-  --accent-secondary: #B8A8C9;
-  --surface: #252320;
-  --card-bg: #2a2730;
+  --bg: #1e1a16;
+  --text: #f0ebe4;
+  --muted: #9a9087;
+  --border: #3d352c;
+  --accent: #c4b5a5;
+  --accent-secondary: #d0c4b6;
+  --accent-pastel: #b8a898;
+  --accent-hint: #8fa3aa;
+  --surface: #28231e;
+  --card-bg: #2e2820;
 }
 
 /* Reset */

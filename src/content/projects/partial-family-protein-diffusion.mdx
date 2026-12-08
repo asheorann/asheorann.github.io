@@ -1,0 +1,14 @@
+---
+title: "Partial Family Conditioned Parallel Sampling for Protein Masked Diffusion"
+date: 2026-05-15
+summary: "A two-channel nested masked diffusion model that couples residue masking with coarse chemical-family conditioning for protein sequence design, demonstrating that full family specification recovers target folds while maintaining sequence diversity."
+tags: ["research", "generative-models", "proteins"]
+featured: true
+hasFullPage: false
+links:
+  - { label: "paper", url: "/papers/CIS_6270_Project_2_Paper__Final_.pdf" }
+---
+
+Co-authored with Yan Pan and Neha Peddinti for CIS 6270 (Generative Models for Biology) at Penn.
+
+We introduce a two-channel nested absorbing diffusion model that couples residue masking with coarse chemical-family conditioning via family-renormalized logits, paired with periodic Total Variation probing to avoid committing coupled sites simultaneously. Full chemical-family specification (100%) recovers target folds (+0.297 Ref-TM) through sequence-specific biochemical patterning while maintaining 62-63% sequence diversity. However, partial conditioning (50% or less) stays near the unconditioned fold floor.

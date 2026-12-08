@@ -41,8 +41,7 @@ const topOfMindNodes = [
   {
     id: 'generative-models',
     title: 'Generative Models for Biology',
-    // TODO: add one line on my specific project with the Chatterjee lab.
-    blurb: `I'm learning flow matching and diffusion, continuous and discrete, through Penn's CIS 6270 with Pranam Chatterjee. The course covers discrete generative models for designing peptide and protein therapeutics.`
+    blurb: `Through Penn's CIS 6270 with Pranam Chatterjee, I've been working on flow matching and diffusion for biological sequence design. Recent work includes <a href="/papers/CIS_6270_Project_2_Paper__Final_.pdf" target="_blank" rel="noopener">partial family-conditioned protein diffusion</a> and <a href="/papers/Feasibility_Guidance.pdf" target="_blank" rel="noopener">FEAST</a>, a feasibility-gated steering method for continuous generative models.`
   },
   {
     id: 'ai-safety',
@@ -560,7 +559,7 @@ const topOfMindNodes = [
     position: relative;
   }
 
-  /* Gradient Mesh Background */
+  /* Gradient Mesh Background - Warm sand tones with subtle hints */
   .gradient-mesh {
     position: fixed;
     top: 0;
@@ -568,24 +567,24 @@ const topOfMindNodes = [
     width: 100%;
     height: 100%;
     z-index: -1;
-    opacity: 0.35;
+    opacity: 0.4;
     background:
-      radial-gradient(at 20% 30%, rgba(168, 181, 217, 0.15) 0px, rgba(168, 181, 217, 0.08) 30%, transparent 60%),
-      radial-gradient(at 80% 20%, rgba(168, 181, 217, 0.12) 0px, rgba(168, 181, 217, 0.06) 30%, transparent 60%),
-      radial-gradient(at 40% 80%, rgba(184, 168, 201, 0.1) 0px, rgba(184, 168, 201, 0.05) 30%, transparent 60%),
-      radial-gradient(at 90% 70%, rgba(168, 181, 217, 0.1) 0px, rgba(168, 181, 217, 0.04) 30%, transparent 60%);
+      radial-gradient(at 20% 30%, rgba(196, 181, 165, 0.12) 0px, rgba(196, 181, 165, 0.06) 30%, transparent 60%),
+      radial-gradient(at 80% 20%, rgba(201, 212, 216, 0.1) 0px, rgba(201, 212, 216, 0.05) 30%, transparent 60%),
+      radial-gradient(at 40% 80%, rgba(184, 169, 154, 0.1) 0px, rgba(184, 169, 154, 0.05) 30%, transparent 60%),
+      radial-gradient(at 90% 70%, rgba(212, 197, 181, 0.08) 0px, rgba(212, 197, 181, 0.04) 30%, transparent 60%);
     animation: meshShift 20s ease-in-out infinite;
     transition: opacity 400ms ease;
     filter: blur(2px);
   }
 
   [data-theme="dark"] .gradient-mesh {
-    opacity: 0.2;
+    opacity: 0.15;
     background:
-      radial-gradient(at 20% 30%, rgba(168, 181, 217, 0.08) 0px, transparent 50%),
-      radial-gradient(at 80% 20%, rgba(168, 181, 217, 0.06) 0px, transparent 50%),
-      radial-gradient(at 40% 80%, rgba(184, 168, 201, 0.05) 0px, transparent 50%),
-      radial-gradient(at 90% 70%, rgba(168, 181, 217, 0.05) 0px, transparent 50%);
+      radial-gradient(at 20% 30%, rgba(196, 181, 165, 0.08) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, rgba(143, 163, 170, 0.06) 0px, transparent 50%),
+      radial-gradient(at 40% 80%, rgba(184, 169, 154, 0.05) 0px, transparent 50%),
+      radial-gradient(at 90% 70%, rgba(196, 181, 165, 0.05) 0px, transparent 50%);
   }
 
   @keyframes meshShift {
@@ -622,7 +621,7 @@ const topOfMindNodes = [
   .float-1 {
     width: 350px;
     height: 350px;
-    background: radial-gradient(circle, rgba(168, 181, 217, 0.3) 0%, rgba(168, 181, 217, 0.15) 50%, transparent 100%);
+    background: radial-gradient(circle, rgba(196, 181, 165, 0.25) 0%, rgba(196, 181, 165, 0.12) 50%, transparent 100%);
     top: 10%;
     right: 15%;
     animation: float1 25s ease-in-out infinite;
@@ -631,7 +630,7 @@ const topOfMindNodes = [
   .float-2 {
     width: 250px;
     height: 250px;
-    background: radial-gradient(circle, rgba(184, 168, 201, 0.28) 0%, rgba(184, 168, 201, 0.12) 50%, transparent 100%);
+    background: radial-gradient(circle, rgba(201, 212, 216, 0.22) 0%, rgba(201, 212, 216, 0.1) 50%, transparent 100%);
     bottom: 15%;
     left: 10%;
     animation: float2 30s ease-in-out infinite;
@@ -640,7 +639,7 @@ const topOfMindNodes = [
   .float-3 {
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, rgba(168, 181, 217, 0.25) 0%, rgba(168, 181, 217, 0.1) 50%, transparent 100%);
+    background: radial-gradient(circle, rgba(212, 197, 181, 0.2) 0%, rgba(212, 197, 181, 0.08) 50%, transparent 100%);
     top: 50%;
     left: 5%;
     animation: float3 35s ease-in-out infinite;
@@ -649,7 +648,7 @@ const topOfMindNodes = [
   .float-4 {
     width: 220px;
     height: 220px;
-    background: radial-gradient(circle, rgba(184, 168, 201, 0.32) 0%, rgba(184, 168, 201, 0.14) 50%, transparent 100%);
+    background: radial-gradient(circle, rgba(184, 169, 154, 0.26) 0%, rgba(184, 169, 154, 0.12) 50%, transparent 100%);
     bottom: 25%;
     right: 20%;
     animation: float4 28s ease-in-out infinite;
@@ -701,7 +700,7 @@ const topOfMindNodes = [
   }
 
   [data-theme="dark"] .float-circle {
-    opacity: 0.25;
+    opacity: 0.18;
   }
 
   /* Cursor Light */
@@ -709,7 +708,7 @@ const topOfMindNodes = [
     position: fixed;
     width: 700px;
     height: 700px;
-    background: radial-gradient(circle, rgba(108, 121, 157, 0.12) 0%, rgba(124, 108, 141, 0.08) 35%, rgba(108, 121, 157, 0.05) 60%, transparent 80%);
+    background: radial-gradient(circle, rgba(184, 169, 154, 0.1) 0%, rgba(196, 181, 165, 0.06) 35%, rgba(184, 169, 154, 0.03) 60%, transparent 80%);
     pointer-events: none;
     z-index: 1;
     transform: translate(-50%, -50%);
@@ -720,7 +719,7 @@ const topOfMindNodes = [
   }
 
   [data-theme="dark"] .cursor-light {
-    background: radial-gradient(circle, rgba(168, 181, 217, 0.22) 0%, rgba(184, 168, 201, 0.16) 30%, rgba(168, 181, 217, 0.1) 50%, transparent 75%);
+    background: radial-gradient(circle, rgba(196, 181, 165, 0.18) 0%, rgba(184, 169, 154, 0.12) 30%, rgba(196, 181, 165, 0.08) 50%, transparent 75%);
     mix-blend-mode: lighten;
     filter: blur(30px);
   }
@@ -737,8 +736,8 @@ const topOfMindNodes = [
     top: 0;
     left: 0;
     right: 0;
-    background: rgba(232, 181, 99, 0.15);
-    border-bottom: 1px solid rgba(232, 181, 99, 0.3);
+    background: rgba(184, 169, 154, 0.15);
+    border-bottom: 1px solid rgba(184, 169, 154, 0.3);
     backdrop-filter: blur(10px);
     padding: 0.5rem;
     text-align: center;
@@ -747,13 +746,17 @@ const topOfMindNodes = [
   }
 
   .construction-banner span {
-    color: #D4941E;
+    color: #8a7f74;
     font-size: 0.8125rem;
   }
 
   [data-theme="dark"] .construction-banner {
-    background: rgba(232, 181, 99, 0.1);
-    border-bottom: 1px solid rgba(232, 181, 99, 0.2);
+    background: rgba(196, 181, 165, 0.1);
+    border-bottom: 1px solid rgba(196, 181, 165, 0.2);
+  }
+
+  [data-theme="dark"] .construction-banner span {
+    color: #c4b5a5;
   }
 
   /* Scroll Progress Indicator */
@@ -762,11 +765,11 @@ const topOfMindNodes = [
     top: 0;
     left: 0;
     width: 0%;
-    height: 3px;
+    height: 2px;
     background: linear-gradient(90deg, var(--accent) 0%, var(--accent-secondary) 100%);
     z-index: 1002;
     transition: width 100ms ease-out;
-    box-shadow: 0 0 10px var(--accent);
+    box-shadow: 0 0 6px var(--accent);
   }
 
   /* Intro Section */
@@ -1130,7 +1133,7 @@ const topOfMindNodes = [
     line-height: 1.1;
     margin-bottom: 1.5rem;
     letter-spacing: -0.02em;
-    background: linear-gradient(135deg, #2c3e50 0%, #34495e 25%, #5a6d8a 50%, var(--accent) 75%, var(--accent-secondary) 100%);
+    background: linear-gradient(135deg, #3d342c 0%, #5a4f44 25%, #7a6d60 50%, var(--accent) 75%, var(--accent-secondary) 100%);
     background-size: 200% 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -1139,8 +1142,11 @@ const topOfMindNodes = [
   }
 
   [data-theme="dark"] .hero-name-large {
-    background: linear-gradient(135deg, #95a5b8 0%, var(--accent) 40%, var(--accent-secondary) 100%);
+    background: linear-gradient(135deg, #c4b8aa 0%, var(--accent) 40%, var(--accent-secondary) 100%);
     background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 
   @keyframes gradientShift {
@@ -1251,7 +1257,7 @@ const topOfMindNodes = [
   .pin-toggle.active {
     color: var(--accent);
     border-color: var(--accent);
-    background: rgba(168, 181, 217, 0.1);
+    background: rgba(184, 169, 154, 0.12);
   }
 
   .pin-toggle.active svg {
@@ -1518,9 +1524,10 @@ const topOfMindNodes = [
     margin-left: 1.5rem;
     margin-bottom: 1rem;
     transform: rotate(-2deg);
-    background: white;
+    background: #fdfaf6;
     padding: 8px 8px 24px 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 12px rgba(60, 50, 40, 0.08);
+    border: 1px solid var(--border);
   }
 
   .community-photo {
