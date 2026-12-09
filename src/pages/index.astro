@@ -101,8 +101,7 @@ const topOfMindNodes = [
         <a href="#home" class="nav-link active" data-tab="home">anushka sheoran</a>
       </div>
       <div class="nav-right">
-        <a href="#thinking" class="nav-link" data-tab="thinking">thinking</a>
-        <a href="/building" class="nav-link">building</a>
+        <a href="/work" class="nav-link">work</a>
         <button class="pin-toggle active" id="pin-toggle" aria-label="Pin navigation" title="Unpin navigation">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 17v5"></path>
@@ -234,7 +233,7 @@ const topOfMindNodes = [
                     <div class="project-header">
                       <h3>
                         {project.data.hasFullPage ? (
-                          <a href={`/building/${project.slug}`}>{project.data.title}</a>
+                          <a href={`/work/${project.slug}`}>{project.data.title}</a>
                         ) : (
                           <span>{project.data.title}</span>
                         )}
@@ -751,9 +750,11 @@ const topOfMindNodes = [
   }
 
   .intro-full p {
-    line-height: 1.6;
+    font-family: var(--font-serif);
+    line-height: 1.7;
     margin: 0;
-    font-size: 1rem;
+    font-size: 1.0625rem;
+    letter-spacing: 0;
   }
 
   .intro-full p + p {
@@ -887,17 +888,18 @@ const topOfMindNodes = [
   .mindmap-node-button {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 0.5rem 0.75rem;
-    font-family: var(--font-sans);
-    font-size: 0.875rem;
+    border-radius: 3px;
+    padding: 0.5rem 0.875rem;
+    font-family: var(--font-serif);
+    font-size: 0.9375rem;
     font-weight: 500;
     color: var(--text);
     cursor: pointer;
     transition: border-color 200ms ease, background 200ms ease, box-shadow 200ms ease;
     max-width: 180px;
     text-align: left;
-    line-height: 1.3;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
   }
 
   .mindmap-node-button:hover,
@@ -941,8 +943,9 @@ const topOfMindNodes = [
   }
 
   .mindmap-blurb p {
+    font-family: var(--font-sans);
     font-size: 0.875rem;
-    line-height: 1.5;
+    line-height: 1.6;
     color: var(--text);
     margin: 0;
   }
@@ -1089,12 +1092,12 @@ const topOfMindNodes = [
   }
 
   .hero-name-large {
-    font-family: var(--font-display);
-    font-size: 4.5rem;
-    font-weight: 600;
+    font-family: var(--font-serif);
+    font-size: 4rem;
+    font-weight: 400;
     line-height: 1.1;
     margin-bottom: 1.5rem;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
     color: var(--text);
   }
 
@@ -1108,11 +1111,13 @@ const topOfMindNodes = [
   }
 
   .hero-tagline {
-    font-size: 1.25rem;
-    line-height: 1.6;
-    color: var(--text);
-    max-width: 600px;
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: var(--muted);
+    max-width: 540px;
     margin: 0 auto 1.5rem;
+    letter-spacing: -0.01em;
   }
 
   .location-tag {
@@ -1122,8 +1127,10 @@ const topOfMindNodes = [
   }
 
   .location-tag span {
+    font-family: var(--font-mono);
     color: var(--muted);
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.03em;
   }
 
   .scroll-indicator {
@@ -1520,12 +1527,13 @@ const topOfMindNodes = [
 
 
   .nav-link {
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    font-weight: 500;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 400;
     color: var(--muted);
     text-decoration: none;
     border: none;
+    letter-spacing: 0.04em;
     transition: color 200ms ease;
   }
 
@@ -1535,14 +1543,16 @@ const topOfMindNodes = [
   }
 
   .nav-link.active {
-    color: var(--accent);
+    color: var(--text);
     border: none;
   }
 
   .section-heading {
-    font-size: 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
     margin-bottom: 1.25rem;
     margin-top: 3rem;
+    letter-spacing: 0.04em;
     color: var(--muted);
     opacity: 0;
     transform: translateX(-10px);
@@ -1693,9 +1703,11 @@ const topOfMindNodes = [
   }
 
   .project-card h3 {
-    font-size: 1.125rem;
+    font-family: var(--font-serif);
+    font-size: 1.1875rem;
     margin-bottom: 0.5rem;
-    font-weight: 600;
+    font-weight: 500;
+    letter-spacing: -0.01em;
   }
 
   .project-card h3 a {
@@ -1705,7 +1717,7 @@ const topOfMindNodes = [
   }
 
   .project-card h3 a:hover {
-    color: var(--accent-secondary);
+    color: var(--accent-warm);
   }
 
   .project-card h3 span {
@@ -1722,8 +1734,9 @@ const topOfMindNodes = [
   }
 
   .project-bullets li {
+    font-family: var(--font-sans);
     font-size: 0.875rem;
-    line-height: 1.4;
+    line-height: 1.5;
     padding-left: 1rem;
     position: relative;
     color: var(--muted);
@@ -1731,11 +1744,10 @@ const topOfMindNodes = [
   }
 
   .project-bullets li::before {
-    content: '·';
+    content: '-';
     position: absolute;
     left: 0;
-    color: var(--accent);
-    font-weight: bold;
+    color: var(--accent-hint);
   }
 
   .project-takeaway {

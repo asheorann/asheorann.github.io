@@ -14,10 +14,10 @@ function formatDate(date: Date): string {
 }
 ---
 
-<BaseLayout title="Building — Anushka Sheoran">
+<BaseLayout title="Work — Anushka Sheoran">
   <div class="page-header">
     <div class="container">
-      <h1>building</h1>
+      <h1>work</h1>
     </div>
   </div>
 
@@ -31,7 +31,7 @@ function formatDate(date: Date): string {
             </div>
             <h2>
               {project.data.hasFullPage ? (
-                <a href={`/building/${project.slug}`}>{project.data.title}</a>
+                <a href={`/work/${project.slug}`}>{project.data.title}</a>
               ) : (
                 <span>{project.data.title}</span>
               )}
